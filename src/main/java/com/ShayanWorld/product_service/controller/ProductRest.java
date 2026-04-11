@@ -8,6 +8,6 @@ public class ProductRest {
 
     @GetMapping("/product")
     public String getProductName() {
-        return "This is a product";
+        return "Checking git commit in product";
     }
 }
